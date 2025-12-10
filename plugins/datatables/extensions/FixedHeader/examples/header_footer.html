@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="initial-scale=1.0, maximum-scale=2.0">
+    <title>Nepal Job Portal - Staff Table Example</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" type="text/css" href="media/css/jquery.dataTables.css">
+    <link rel="stylesheet" type="text/css" href="media/css/dataTables.fixedHeader.css">
+
+    <!-- JS -->
+    <script src="media/js/jquery.js"></script>
+    <script src="media/js/jquery.dataTables.js"></script>
+    <script src="media/js/dataTables.fixedHeader.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            var table = $('#example').DataTable();
+            new $.fn.dataTable.FixedHeader(table, { bottom: true });
+        });
+    </script>
+</head>
+
+<body>
+    <div class="container">
+        <section>
+            <h1>Nepal Job Portal Staff Table <span>Header and footer fixed</span></h1>
+            <p>This table shows Nepal-based company staff and office details for demonstration purposes in the viva.</p>
+
+            <table id="example" class="display" cellspacing="0" width="100%">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Position</th>
+                        <th>Company</th>
+                        <th>City</th>
+                        <th>Age</th>
+                        <th>Contact</th>
+                    </tr>
+                </thead>
+                <tfoot>
+                    <tr>
+                        <th>Name</th>
+                        <th>Position</th>
+                        <th>Company</th>
+                        <th>City</th>
+                        <th>Age</th>
+                        <th>Contact</th>
+                    </tr>
+                </tfoot>
+                <tbody>
+                    <tr>
+                        <td>Saroj Koirala</td>
+                        <td>Software Engineer</td>
+                        <td>TechNepal Pvt Ltd</td>
+                        <td>Kathmandu</td>
+                        <td>28</td>
+                        <td>9841234567</td>
+                    </tr>
+                    <tr>
+                        <td>Priya Shrestha</td>
+                        <td>HR Manager</td>
+                        <td>Everest Solutions</td>
+                        <td>Pokhara</td>
+                        <td>34</td>
+                        <td>9807654321</td>
+                    </tr>
+                    <tr>
+                        <td>Anil Gurung</td>
+                        <td>Project Lead</td>
+                        <td>Himalayan IT</td>
+                        <td>Kathmandu</td>
+                        <td>40</td>
+                        <td>9812345678</td>
+                    </tr>
+                    <tr>
+                        <td>Sabina Rana</td>
+                        <td>Marketing Executive</td>
+                        <td>Kathmandu Media</td>
+                        <td>Kathmandu</td>
+                        <td>26</td>
+                        <td>9851234567</td>
+                    </tr>
+                    <tr>
+                        <td>Bikash Thapa</td>
+                        <td>Accountant</td>
+                        <td>Pokhara Fintech</td>
+                        <td>Pokhara</td>
+                        <td>32</td>
+                        <td>9845671234</td>
+                    </tr>
+                    <tr>
+                        <td>Rojina KC</td>
+                        <td>Customer Support</td>
+                        <td>Everest Solutions</td>
+                        <td>Pokhara</td>
+                        <td>29</td>
+                        <td>9804567890</td>
+                    </tr>
+                    <tr>
+                        <td>Kiran Bhandari</td>
+                        <td>CEO</td>
+                        <td>TechNepal Pvt Ltd</td>
+                        <td>Kathmandu</td>
+                        <td>45</td>
+                        <td>9845678910</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+    <footer>
+        <p style="text-align:center; margin-top:20px;">Nepal Job Portal - Viva Demo Project</p>
+    </footer>
+</body>
+</html>
